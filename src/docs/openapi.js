@@ -173,8 +173,8 @@ const standardEndpoints = [
     tag: "Cek Billing",
     summary: "Cek anomali kelebihan kVARh",
     sources: [
-      { db: "Oracle", name: "DTKS.CEK_ANOMALI_KELEBIHAN_KVARH" },
-      { db: "PostgreSQL", name: "kunabakti.cek_anomali_kelebihan_kvarh" },
+      { db: "Oracle", name: "DTKS.cek_anomali_kelebihan_kvarh_v1" },
+      { db: "PostgreSQL", name: "opharapp.cek_anomali_kelebihan_kvarh_v1" },
     ],
   },
   {
@@ -291,8 +291,8 @@ const standardEndpoints = [
     tag: "Cek Billing",
     summary: "Cek pelanggan C kVARh",
     sources: [
-      { db: "Oracle", name: "dtks.cek_plg_c_kvarh" },
-      { db: "PostgreSQL", name: "kunabakti.cek_plg_c_kvarh" },
+      { db: "Oracle", name: "dtks.CEK_PLG_C_KVARH_V1" },
+      { db: "PostgreSQL", name: "opharapp.cek_plg_c_kvarh_v1" },
     ],
   },
   {

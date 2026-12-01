@@ -13,7 +13,7 @@ const cekPlgCKvarh = async ({ thblrek, unitupi, idpel, limit }) => {
 
             let sql = `
                 SELECT *
-                FROM dtks.cek_plg_c_kvarh
+                FROM dtks.cek_plg_c_kvarh_v1
                 WHERE THBLREK = :thblrek
             `;
 
@@ -55,7 +55,7 @@ const cekPlgCKvarh = async ({ thblrek, unitupi, idpel, limit }) => {
     const postgresQuery = async () => {
         let sql = `
             SELECT *
-            FROM kunabakti.cek_plg_c_kvarh
+            FROM opharapp.cek_plg_c_kvarh_v1
             WHERE thblrek = $1
         `;
 

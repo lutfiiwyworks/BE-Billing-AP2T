@@ -18,7 +18,7 @@ const getCekAnomaliKelebihanKvarh = async ({
 
       let sql = `
         SELECT *
-        FROM DTKS.CEK_ANOMALI_KELEBIHAN_KVARH
+        FROM DTKS.cek_anomali_kelebihan_kvarh_v1
         WHERE THBLREK = :thblrek
       `;
 
@@ -53,7 +53,7 @@ const getCekAnomaliKelebihanKvarh = async ({
   const postgresQuery = async () => {
     let sql = `
       SELECT *
-      FROM kunabakti.cek_anomali_kelebihan_kvarh
+      FROM opharapp.cek_anomali_kelebihan_kvarh_v1
       WHERE thblrek = $1
     `;
 
